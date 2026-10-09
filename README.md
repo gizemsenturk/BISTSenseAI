@@ -174,4 +174,22 @@ These steps describe the repository's intended startup path. They have **not bee
 
 ---
 
+## Application Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/01-dashboard-overview.png)
+
+### Data Cleaning & Volume Analysis
+![Data Cleaning](screenshots/02-data-cleaning.png)
+
+### Model Performance
+![Model Performance](screenshots/03-model-performance.png)
+
+### Final Risk Predictions
+![Risk Predictions](screenshots/04-risk-predictions.png)
+
+### AI Assistant & Market News
+![AI Assistant](screenshots/05-ai-assistant-news.png)
+  
+
 *For educational, research, and portfolio demonstration purposes only. Not financial advice.*
